@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="DeOpdracht/DeOpdracht.vbproj" />
+  <Project Path="EvolutieTheorieDerDelegates/EvolutieTheorieDerDelegates.vbproj" />
+  <Project Path="Grafisch/Grafisch.vbproj" />
+  <Project Path="HetCern/HetCern.vbproj" />
+  <Project Path="RadioStation/RadioStation.vbproj" />
+  <Project Path="WinFormsApp1/WinFormsApp1.vbproj" />
+</Solution>
