@@ -1,4 +1,4 @@
-Module Program
+Public Module Program
     Sub Main(args As String())
         ToonGetal(43)
         Dim uitkomst = TelOp(3.5, 4.2)
@@ -12,7 +12,7 @@ Module Program
         ToonGetal(x)
     End Sub
 
-    Private Sub DoeIets(ByRef y As Integer)
+    Sub DoeIets(ByRef y As Integer)
         y = 200
     End Sub
 

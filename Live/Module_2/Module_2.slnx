@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="FunProc/FunProc.vbproj" />
+  <Project Path="TestFunProc/TestFunProc.vbproj" />
 </Solution>

@@ -38,7 +38,7 @@ Module Program
         Console.ReadLine()
     End Sub
 
-    Private Sub ShowIQ(attempt As Integer)
+    Sub ShowIQ(attempt As Integer)
         Select Case attempt
             Case 1
                 Console.WriteLine("Your IQ level is brilliant")
@@ -55,7 +55,7 @@ Module Program
         End Select
     End Sub
 
-    Private Function AreEqual(guess As String, wordToBeGuessed As String) As Boolean
+    Function AreEqual(guess As String, wordToBeGuessed As String) As Boolean
         Return guess = wordToBeGuessed
         'if (guess == wordToBeGuessed)
         '{
@@ -64,20 +64,22 @@ Module Program
         'return false;
     End Function
 
-    Private Function IsValidInput(guess As String) As Boolean
+    Function IsValidInput(guess As String) As Boolean
         If guess Is Nothing OrElse guess.Length <> MAX_WORD_LENGTH Then
             Console.WriteLine("Ongeldig woord")
             Return False
+        Else
+            Return True
         End If
-        Return True
+
     End Function
 
-    Private Function AskWord(attempt As Integer) As String
+    Function AskWord(attempt As Integer) As String
         Console.WriteLine($"{attempt}e beurt. Geef een woord")
         Return Console.ReadLine()
     End Function
 
-    Private Function GenerateWord() As String
+    Function GenerateWord() As String
         Dim idx As Integer = Random.Shared.Next(0, wordlist.Length)
         Return wordlist(idx)
     End Function
