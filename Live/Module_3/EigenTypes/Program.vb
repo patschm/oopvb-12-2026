@@ -7,13 +7,13 @@ Module Program
 
         Dim mask = WeekDay.Dinsdag Or WeekDay.Donderdag
 
-        Console.WriteLine((mask And WeekDay.Woensdag).ToString())
+        Console.WriteLine((mask And WeekDay.Donderdag).ToString())
 
 
     End Sub
 End Module
 
-Enum WeekDay
+Enum WeekDay As Byte
     Zondag = 1
     Maandag = 2
     Dinsdag = 4

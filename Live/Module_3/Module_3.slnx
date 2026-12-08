@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="EigenTypes/EigenTypes.vbproj" />
+  <Project Path="Objecten/Objecten.vbproj" />
 </Solution>
