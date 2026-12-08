@@ -14,6 +14,7 @@ Module Program
         Dim text As Char
         Dim isOld As Boolean = True
         Dim str As String = Nothing
+        str = Console.ReadLine()
 
         Console.WriteLine(Result)
 
