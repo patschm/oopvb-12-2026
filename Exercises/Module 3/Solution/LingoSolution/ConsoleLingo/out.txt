@@ -1,6 +1,0 @@
-quota
-1e beurt. Geef een woord
-Unhandled exception. System.NullReferenceException: Object reference not set to an instance of an object.
-   at ConsoleLingo.LingoWord..ctor(String word) in D:\OOPVB\Exercises\Module 3\Solution\LingoSolution\ConsoleLingo\LingoWord.vb:line 33
-   at ConsoleLingo.Program.AskWord(Int32 attempt) in D:\OOPVB\Exercises\Module 3\Solution\LingoSolution\ConsoleLingo\Program.vb:line 63
-   at ConsoleLingo.Program.Main(String[] args) in D:\OOPVB\Exercises\Module 3\Solution\LingoSolution\ConsoleLingo\Program.vb:line 24

@@ -9,6 +9,8 @@ Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "LingoGame", "LingoGame\Ling
 EndProject
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "LingoWeb", "LingoWeb\LingoWeb.vbproj", "{6AA7CB31-9DC9-4EAB-988F-10EAB308BFC0}"
 EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "LingoWPF", "LingoWPF\LingoWPF.vbproj", "{5800A489-4DF0-4E64-BD67-378EE67FBEDE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -55,6 +57,18 @@ Global
 		{6AA7CB31-9DC9-4EAB-988F-10EAB308BFC0}.Release|x64.Build.0 = Release|Any CPU
 		{6AA7CB31-9DC9-4EAB-988F-10EAB308BFC0}.Release|x86.ActiveCfg = Release|Any CPU
 		{6AA7CB31-9DC9-4EAB-988F-10EAB308BFC0}.Release|x86.Build.0 = Release|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Debug|x64.Build.0 = Debug|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Debug|x86.Build.0 = Debug|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Release|x64.ActiveCfg = Release|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Release|x64.Build.0 = Release|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Release|x86.ActiveCfg = Release|Any CPU
+		{5800A489-4DF0-4E64-BD67-378EE67FBEDE}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
