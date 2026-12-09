@@ -12,10 +12,6 @@ Public Class LingoWord
         For Each c As LingoCharacter In internalWord
             c.Draw()
         Next
-        'for(int i = 0; i < internalWord.Length; i++)
-        '{
-        '    this.internalWord[i].Draw();
-        '}
         Console.WriteLine()
     End Sub
 
@@ -29,7 +25,10 @@ Public Class LingoWord
     End Function
 
     Public Sub New(word As String)
+        'ReDim internalWord(word.Length - 1)
         ' VB array sizes are upper bounds, hence Length - 1
+        'Dim x = Me.internalWord.Length
+
         Me.internalWord = New LingoCharacter(word.Length - 1) {}
 
         For i As Integer = 0 To word.Length - 1

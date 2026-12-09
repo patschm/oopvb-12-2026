@@ -14,6 +14,7 @@ Module Program
     Sub Main(args As String())
         ' TODO 5b: Change the string to LingoWord
         Dim wordToBeGuessed As LingoWord = GenerateWord()
+        Console.WriteLine(wordToBeGuessed.internalWord Is Nothing)
 #If DEBUG Then
         ' TODO 6: Use the Show method here
         wordToBeGuessed.Show()
@@ -40,7 +41,7 @@ Module Program
         ' TODO 2: Rewrite this code by using the IQ enumeration in IQ.cs
         If attempt <= 5 Then
             Dim level As IQ = CType(attempt, IQ)
-            Console.WriteLine("Your IQ level is {0} ", level)
+            Console.WriteLine($"Your IQ level is {level} ")
         Else
             Console.WriteLine("Your IQ level is so low that it cannot be expressed ")
         End If
