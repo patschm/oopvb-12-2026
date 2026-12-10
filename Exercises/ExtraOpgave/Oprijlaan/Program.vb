@@ -28,8 +28,6 @@ Module Program
         AddHandler lus.Detect, AddressOf lamp.Aan
         AddHandler lus.Detect, AddressOf cam.Start
 
-
-
         lus.Detecteert()
 
 
