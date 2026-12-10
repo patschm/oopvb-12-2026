@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>LingoWinForms</RootNamespace>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <StartupObject>LingoWinForms.Program</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LingoGame\LingoGame.vbproj" />
+  </ItemGroup>
+
+  <!-- The game rules are shared with the WPF version -->
+  <ItemGroup>
+    <Compile Include="..\LingoWPF\LingoRound.vb" Link="LingoRound.vb" />
+  </ItemGroup>
+
+</Project>
