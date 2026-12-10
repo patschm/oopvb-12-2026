@@ -51,7 +51,7 @@ Partial Class Form1
         Button2.TabIndex = 1
         Button2.Text = "Button2"
         Button2.UseVisualStyleBackColor = True
-        AddHandler Button2.Click, AddressOf Me.Button2_Click
+        'AddHandler Button2.Click, AddressOf Me.Button2_Click
         ' 
         ' Form1
         ' 
@@ -74,6 +74,6 @@ Partial Class Form1
 
     Friend WithEvents Button1 As Button
     Dim field As TextBox
-    Friend Button2 As Button
+    Friend WithEvents Button2 As Button
 
 End Class
