@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="DoomsdayPreppers/DoomsdayPreppers.vbproj" />
+  <Project Path="IDS/IDS.vbproj" />
+  <Project Path="Oprijlaan/Oprijlaan.vbproj" />
+  <Project Path="Philips/Philips.vbproj" />
+  <Project Path="Ricol/Ricol.vbproj" />
+  <Project Path="Standaarden/Standaarden.vbproj" Id="f66e2ec2-439e-470d-8cef-fac3f3f8a57d" />
+  <Project Path="Yunex/Yunex.vbproj" />
+</Solution>

@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Oprijlaan</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DoomsdayPreppers\DoomsdayPreppers.vbproj" />
+    <ProjectReference Include="..\IDS\IDS.vbproj" />
+    <ProjectReference Include="..\Philips\Philips.vbproj" />
+    <ProjectReference Include="..\Ricol\Ricol.vbproj" />
+    <ProjectReference Include="..\Yunex\Yunex.vbproj" />
+  </ItemGroup>
+
+</Project>
